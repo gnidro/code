@@ -655,6 +655,62 @@
 //}
 
 
+//#include<iostream>
+//using namespace std;
+//#include<cmath>
+//int main()
+//{
+//	int n = 0,i = 0;
+//	cin>>n;
+//	
+//	for(i = n;i>=0;i--)
+//	{
+//		int a =0;
+//		cin>>a;
+//		if(a==0)
+//		{
+//			continue;
+//		}
+//		else if(a<0)
+//		{
+//			cout<<"-";
+//		}
+//		else
+//		{
+//			if(i!=n)
+//			{
+//				cout<<"+";
+//			}
+//		}
+//		
+//		a = abs(a);
+//		if(a==1&&i==0)
+//		{
+//			cout<<"1";
+//		}
+//		if(a!=1)
+//		{
+//			cout<<a;
+//		}
+//		
+//		if(i==1)
+//		{
+//			cout<<"x";
+//		}
+//		if(i>1)
+//		{
+//			cout<<"x^"<<i;
+//		}
+//		
+//		
+//		
+//	}
+//	
+//	
+//	
+//	return 0;
+// } 
+
 
 
 
